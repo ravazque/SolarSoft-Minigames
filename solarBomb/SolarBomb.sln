@@ -1,0 +1,19 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SolarBomb", "SolarBomb.csproj", "{76AF4E44-D5E3-45E7-97CB-618ECF07A078}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+	Debug|Any CPU = Debug|Any CPU
+	ExportDebug|Any CPU = ExportDebug|Any CPU
+	ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{76AF4E44-D5E3-45E7-97CB-618ECF07A078}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76AF4E44-D5E3-45E7-97CB-618ECF07A078}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76AF4E44-D5E3-45E7-97CB-618ECF07A078}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{76AF4E44-D5E3-45E7-97CB-618ECF07A078}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{76AF4E44-D5E3-45E7-97CB-618ECF07A078}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{76AF4E44-D5E3-45E7-97CB-618ECF07A078}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+EndGlobal

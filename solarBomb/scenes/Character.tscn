@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://ci301dppt0m3l"]
+
+[ext_resource type="Script" uid="uid://rmhixpgk3tkm" path="res://scripts/Character.cs" id="1_agfs1"]
+
+[node name="Character" type="TextureRect" unique_id=1265680824]
+offset_right = 64.0
+offset_bottom = 64.0
+script = ExtResource("1_agfs1")
