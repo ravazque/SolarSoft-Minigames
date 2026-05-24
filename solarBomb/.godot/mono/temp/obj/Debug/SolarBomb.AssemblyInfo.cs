@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SolarBomb")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3efd5621a7470883cb40aae4ead1b578663a0926")]
 [assembly: System.Reflection.AssemblyProductAttribute("SolarBomb")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SolarBomb")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

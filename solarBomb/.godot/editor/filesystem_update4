@@ -1,8 +1,6 @@
-res://scripts/Character.cs
 res://scripts/Bin.cs
-res://Spawner.cs
-res://GameManager.cs
-res://scripts/GameManager.cs
+res://scripts/Character.cs
 res://scripts/Spawner.cs
-res://scenes/Main.tscn
+res://scripts/GameManager.cs
 res://scenes/Character.tscn
+res://scenes/Main.tscn
