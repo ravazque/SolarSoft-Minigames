@@ -1,0 +1,9 @@
+# Godot 4 editor cache and C# build output, regenerated on project open
+.godot/
+.mono/
+mono_crash.*.json
+
+# OS and file manager metadata
+.directory
+.DS_Store
+Thumbs.db
